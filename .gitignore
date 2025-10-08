@@ -1,0 +1,15 @@
+# Chocolatey build artifacts
+*.nupkg
+*.nuspec~
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.user
+*.suo
+*.cache
