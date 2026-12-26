@@ -4,7 +4,7 @@ This is the Chocolatey package for **Got Your Back (GYB)**, a free and open‑so
 
 - Upstream project: [GAM-team/got-your-back](https://github.com/GAM-team/got-your-back)
 - License: Apache 2.0
-- Current packaged version: **1.95.0**
+- Current packaged version: **1.97.0**
 - Chocolatey package: [community.chocolatey.org/packages/gyb](https://community.chocolatey.org/packages/gyb)
 
 ---

@@ -1,9 +1,13 @@
-$packageName = 'gyb'
+$ErrorActionPreference = 'Stop'
+
 $toolsDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
-$installDir = Join-Path $toolsDir "gyb"
+$installDir = Join-Path $toolsDir 'gyb'
+$exePath = Join-Path $installDir 'gyb.exe'
 
 # Remove shim
-Uninstall-BinFile -Name "gyb" -Path (Join-Path $installDir "gyb.exe")
+Uninstall-BinFile -Name 'gyb' -Path $exePath
 
-# Remove PATH entry
-Uninstall-ChocolateyPath "$installDir" 'Machine'
+# Clean up any leftover extracted files
+if (Test-Path -LiteralPath $installDir) {
+    Remove-Item -LiteralPath $installDir -Recurse -Force -ErrorAction SilentlyContinue
+}

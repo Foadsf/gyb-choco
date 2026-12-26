@@ -1,23 +1,25 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="utf-8"?>
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>gyb</id>
-    <version>1.95.0</version>
+    <version>1.97.0</version>
     <title>Got Your Back (GYB)</title>
     <authors>GAM Team</authors>
-    <owners>community</owners>
+    <owners>Foadsf</owners>
     <licenseUrl>https://github.com/GAM-team/got-your-back/blob/master/LICENSE</licenseUrl>
     <projectUrl>https://github.com/GAM-team/got-your-back</projectUrl>
+    <packageSourceUrl>https://github.com/Foadsf/gyb-choco</packageSourceUrl>
+    <docsUrl>https://github.com/GAM-team/got-your-back/wiki</docsUrl>
+    <bugTrackerUrl>https://github.com/GAM-team/got-your-back/issues</bugTrackerUrl>
+    <releaseNotes>https://github.com/GAM-team/got-your-back/releases/tag/v1.97</releaseNotes>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
-    <description>
-      Got Your Back (GYB) is a free and open-source command line tool for backing up and restoring Gmail.
-      This package installs the latest Windows x86_64 release from GitHub.
-    </description>
+    <description>Got Your Back (GYB) is a free and open-source command line tool for backing up and restoring Gmail accounts using Gmail's API over HTTPS.
+
+This package installs the official Windows release (x86_64 or ARM64) from GitHub and creates a 'gyb' shim on PATH.</description>
     <summary>Backup and restore Gmail from the command line</summary>
-    <tags>gmail backup restore cli gyb</tags>
+    <tags>gmail backup restore cli gyb google</tags>
   </metadata>
   <files>
-    <file src="tools\**" target="tools" exclude="**\.gitignore" />
-    <file src="README.md" target="" />
+    <file src="tools\**" target="tools" exclude="**\.git;**\.gitignore" />
   </files>
 </package>
